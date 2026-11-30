@@ -353,7 +353,9 @@ My most recent pushes, pulled straight from GitHub.
 <!-- PUSHES:START -->
 | Date | Repository | Branch | Latest commit |
 |:--|:--|:--|:--|
+| `Nov 27` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/006f2e4988e583f266b88a96d99bffedc7e06825) | `main` | Merge pull request #311 from eMinders/feat/bundle-2-foundations |
 | `Nov 27` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/ef65d574a7ce4a361afd675ab77d0660ba003005) | `main` | Merge pull request #307 from eMinders/feat/memory-inspector-router |
+| `Nov 27` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/6890240d809849a08dae133bc23b6c6faf059f79) | `feat/memory-inspector-router` | docs(memory-inspector): MEMORY_ENGINE_USER_TOKEN in .env.example, a… |
 | `Nov 27` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/05a8812a5585952aaea3557150e889eb660b7f7a) | `main` | Merge pull request #274 from eMinders/docs/showcase |
 <!-- PUSHES:END -->
 
