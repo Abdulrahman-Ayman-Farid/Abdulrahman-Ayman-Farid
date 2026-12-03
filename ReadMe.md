@@ -353,12 +353,12 @@ My most recent pushes, pulled straight from GitHub.
 <!-- PUSHES:START -->
 | Date | Repository | Branch | Latest commit |
 |:--|:--|:--|:--|
-| `Nov 30` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/f90d721d358ccebc3a75c8a3b3d80784d479478f) | `main` | Merge pull request #323 from eMinders/docs/checkpoint-b-app-09 |
-| `Nov 30` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/dd5a3e713bd530bcc8687bf9ab99e53ad3c64d9a) | `docs/checkpoint-b-app-09` | Merge branch 'main' into docs/checkpoint-b-app-09 |
-| `Nov 29` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/9a22719618e8ae9a1915dc68b2b2cc879c173e01) | `fix/320-questions-are-not-facts` | Merge branch 'main' into fix/320-questions-are-not-facts |
-| `Nov 28` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/ec78162bc3d658dc1a2ad20a37e1ae22a6adefa7) | `main` | Merge pull request #313 from eMinders/feat/web-first-screen |
-| `Nov 28` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/0a228f104cfd2bd0e237b6a95646520f03ea8988) | `feat/web-first-screen` | fix(studio): one Time Travel marker per message, and say a timed-ou… |
-| `Nov 27` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/006f2e4988e583f266b88a96d99bffedc7e06825) | `main` | Merge pull request #311 from eMinders/feat/bundle-2-foundations |
+| `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/7f0e33747d96b3db9958650eed6681b3a0ffd2ae) | `main` | Merge pull request #360 from eMinders/fix/studio-drawer-verificatio… |
+| `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/21b099be9e3bbe685743938b397db470ec424ee3) | `fix/studio-drawer-verification-label` | fix(studio): label the memory drawer's kind and verification in wor… |
+| `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/0fa01355d7cc65d0d6ef2f0076368e6159e04ace) | `main` | Merge pull request #355 from eMinders/test/bundle6-live-evidence |
+| `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/92a9b3a660d6905a26711c77550e4aa3723de4d3) | `test/bundle6-live-evidence` | docs(studio): drop the recorder's stale retry comment (Refs #300) |
+| `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/768e4d546a7075459fb811383cf7c6d54e7f7302) | `test/bundle6-live-evidence` | docs(studio): record failure drills D1-D4, D6, D7 on the live demo … |
+| `Dec 1` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/4931e899845b7a84239538c3f838b7526389e742) | `claude/keen-einstein-c9ie6u` | Merge branch 'main' into claude/keen-einstein-c9ie6u |
 <!-- PUSHES:END -->
 
 <sub>[↑ Back to top](#top)</sub>
