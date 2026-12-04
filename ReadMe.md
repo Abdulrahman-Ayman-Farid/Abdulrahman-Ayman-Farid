@@ -354,11 +354,11 @@ My most recent pushes, pulled straight from GitHub.
 | Date | Repository | Branch | Latest commit |
 |:--|:--|:--|:--|
 | `Dec 3` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/25042cfd5dd6e6ff01fee94db1592d4fa33834c2) | `fix/studio-theme-review` | fix(studio): adopt a cross-tab theme change missed during the boot … |
+| `Dec 3` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/e936a3bf5475ab37e527a9787febf3ec1268e61e) | `main` | Merge pull request #365 from eMinders/feat/studio-themes |
 | `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/1a9c4635aa99a63d8f27d05ffd1d8dbd38d36ec3) | `main` | Merge pull request #363 from eMinders/fix/studio-mock-replies-record |
 | `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/9998bf3b30fdf55293cff356561eaf7ad38d10e5) | `main` | Merge pull request #362 from eMinders/fix/studio-signout-redirect |
 | `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/ad698c0f29cd9b23504f01404c04d7abd27866e7) | `fix/studio-signout-redirect` | fix(studio): only a deliberate sign-out drops the login page's retu… |
 | `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/d8b53d099b1e77c73efba63e8b58769461c16ccb) | `main` | Merge pull request #361 from eMinders/fix/studio-episode-channel-badge |
-| `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/b79cb14845b04a75a07d81eeac36dfa45b690acf) | `fix/studio-episode-channel-badge` | fix(studio): no channel badge on a turn in the detail drawer either… |
 <!-- PUSHES:END -->
 
 <sub>[↑ Back to top](#top)</sub>
