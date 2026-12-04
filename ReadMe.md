@@ -353,12 +353,12 @@ My most recent pushes, pulled straight from GitHub.
 <!-- PUSHES:START -->
 | Date | Repository | Branch | Latest commit |
 |:--|:--|:--|:--|
-| `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/7f0e33747d96b3db9958650eed6681b3a0ffd2ae) | `main` | Merge pull request #360 from eMinders/fix/studio-drawer-verificatio… |
-| `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/21b099be9e3bbe685743938b397db470ec424ee3) | `fix/studio-drawer-verification-label` | fix(studio): label the memory drawer's kind and verification in wor… |
-| `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/0fa01355d7cc65d0d6ef2f0076368e6159e04ace) | `main` | Merge pull request #355 from eMinders/test/bundle6-live-evidence |
-| `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/92a9b3a660d6905a26711c77550e4aa3723de4d3) | `test/bundle6-live-evidence` | docs(studio): drop the recorder's stale retry comment (Refs #300) |
-| `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/768e4d546a7075459fb811383cf7c6d54e7f7302) | `test/bundle6-live-evidence` | docs(studio): record failure drills D1-D4, D6, D7 on the live demo … |
-| `Dec 1` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/4931e899845b7a84239538c3f838b7526389e742) | `claude/keen-einstein-c9ie6u` | Merge branch 'main' into claude/keen-einstein-c9ie6u |
+| `Dec 3` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/25042cfd5dd6e6ff01fee94db1592d4fa33834c2) | `fix/studio-theme-review` | fix(studio): adopt a cross-tab theme change missed during the boot … |
+| `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/1a9c4635aa99a63d8f27d05ffd1d8dbd38d36ec3) | `main` | Merge pull request #363 from eMinders/fix/studio-mock-replies-record |
+| `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/9998bf3b30fdf55293cff356561eaf7ad38d10e5) | `main` | Merge pull request #362 from eMinders/fix/studio-signout-redirect |
+| `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/ad698c0f29cd9b23504f01404c04d7abd27866e7) | `fix/studio-signout-redirect` | fix(studio): only a deliberate sign-out drops the login page's retu… |
+| `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/d8b53d099b1e77c73efba63e8b58769461c16ccb) | `main` | Merge pull request #361 from eMinders/fix/studio-episode-channel-badge |
+| `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/b79cb14845b04a75a07d81eeac36dfa45b690acf) | `fix/studio-episode-channel-badge` | fix(studio): no channel badge on a turn in the detail drawer either… |
 <!-- PUSHES:END -->
 
 <sub>[↑ Back to top](#top)</sub>
