@@ -353,12 +353,12 @@ My most recent pushes, pulled straight from GitHub.
 <!-- PUSHES:START -->
 | Date | Repository | Branch | Latest commit |
 |:--|:--|:--|:--|
+| `Dec 3` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/810220a5881a9189db3347d0dffca70708d4e881) | `fix/studio-memory-polling` | docs(studio): state the polling window as the contract in README an… |
+| `Dec 3` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/af6afcf6d25d0c2721cb6a7853c06ff193b27b19) | `main` | Merge pull request #366 from eMinders/fix/studio-theme-review |
+| `Dec 3` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/53e7006c121f8c540e990f11c14e1b731d915569) | `main` | Merge pull request #370 from eMinders/feat/studio-secondary-screens |
+| `Dec 3` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/59600453ac9bf4d0ee148c38ea896e2c641f94c5) | `main` | Merge pull request #368 from eMinders/feat/studio-components-polish |
 | `Dec 3` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/25042cfd5dd6e6ff01fee94db1592d4fa33834c2) | `fix/studio-theme-review` | fix(studio): adopt a cross-tab theme change missed during the boot … |
 | `Dec 3` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/e936a3bf5475ab37e527a9787febf3ec1268e61e) | `main` | Merge pull request #365 from eMinders/feat/studio-themes |
-| `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/1a9c4635aa99a63d8f27d05ffd1d8dbd38d36ec3) | `main` | Merge pull request #363 from eMinders/fix/studio-mock-replies-record |
-| `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/9998bf3b30fdf55293cff356561eaf7ad38d10e5) | `main` | Merge pull request #362 from eMinders/fix/studio-signout-redirect |
-| `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/ad698c0f29cd9b23504f01404c04d7abd27866e7) | `fix/studio-signout-redirect` | fix(studio): only a deliberate sign-out drops the login page's retu… |
-| `Dec 2` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/d8b53d099b1e77c73efba63e8b58769461c16ccb) | `main` | Merge pull request #361 from eMinders/fix/studio-episode-channel-badge |
 <!-- PUSHES:END -->
 
 <sub>[↑ Back to top](#top)</sub>
