@@ -354,11 +354,11 @@ My most recent pushes, pulled straight from GitHub.
 | Date | Repository | Branch | Latest commit |
 |:--|:--|:--|:--|
 | `Dec 4` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/c6fdf38b574d42f1417bf711c094c05df5bfb3d4) | `main` | Merge pull request #372 from eMinders/fix/studio-memory-polling |
+| `Dec 4` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/89c5a4098e78f3e2649ad85993d6b0c964405cf6) | `fix/studio-memory-polling` | Merge remote-tracking branch 'origin/main' into fix/studio-memory-p… |
 | `Dec 3` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/810220a5881a9189db3347d0dffca70708d4e881) | `fix/studio-memory-polling` | docs(studio): state the polling window as the contract in README an… |
 | `Dec 3` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/af6afcf6d25d0c2721cb6a7853c06ff193b27b19) | `main` | Merge pull request #366 from eMinders/fix/studio-theme-review |
 | `Dec 3` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/23ba068be7243539673de73d92cd5b7841b8cd40) | `fix/studio-theme-review` | Merge remote-tracking branch 'origin/main' into fix/studio-theme-re… |
 | `Dec 3` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/0c5209605c7265f8622bbd4e1303a561a9871c6a) | `main` | Merge pull request #371 from eMinders/feat/studio-a11y |
-| `Dec 3` | [**ChronaMind**](https://github.com/eMinders/ChronaMind/commit/53e7006c121f8c540e990f11c14e1b731d915569) | `main` | Merge pull request #370 from eMinders/feat/studio-secondary-screens |
 <!-- PUSHES:END -->
 
 <sub>[↑ Back to top](#top)</sub>
